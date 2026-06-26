@@ -1,0 +1,18 @@
+# Python bytecode (berkas otomatis)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Berkas lingkungan virtual (jika ada)
+venv/
+.venv/
+env/
+
+# Berkas editor teks dan sistem
+.vscode/
+tempCodeRunnerFile.py
+.DS_Store
+
+# Basis data lokal (bersifat privat)
+*.db
+*.sqlite3
